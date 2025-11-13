@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wizard World Elixirs</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="app.js" type="module" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Wizard World Elixirs </h1>
+        <h2>Magical Version</h2>
+    </header>
+
+    <main>
+        <section id="controls" class="controls-container">
+            <input type="search" id="search-input" placeholder="Search for an elixir...">
+            <select id="filter-difficulty">
+                <option value="All">All Difficulties</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Moderate">Moderate</option>
+                <option value="Advanced">Advanced</option>
+                <option value="OneOfAKind">One of a Kind</option>
+                <option value="Unknown">Unknown</option>
+            </select>
+        </section>
+
+        <section id="status-messages"></section>
+
+        <section id="elixirs-list-container" class="list-container"></section>
+    </main>
+
+    <div id="elixir-details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="elixir-details"></div>
+        </div>
+    </div>
+
+</body>
+</html>
